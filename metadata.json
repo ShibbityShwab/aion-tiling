@@ -1,0 +1,21 @@
+{
+    "KPackageStructure": "KWin/Script",
+    "X-Plasma-API": "javascript",
+    "KPlugin": {
+        "Name": "Aion Tiling",
+        "Name[en_GB]": "Aion Tiling",
+        "Description": "Dynamic tiling manager — click a window to make it the primary focus; everything rearranges like a trading dashboard.",
+        "Description[en_GB]": "Dynamic tiling manager — click a window to make it the primary focus; everything rearranges like a trading dashboard.",
+        "Icon": "preferences-system-windows",
+        "Authors": [
+            {
+                "Name": "AionUi",
+                "Email": ""
+            }
+        ],
+        "Id": "aion-tiling",
+        "Version": "1.0",
+        "License": "MIT",
+        "EnabledByDefault": true
+    }
+}
